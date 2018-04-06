@@ -9,3 +9,4 @@
 * [嵌入式笔记：gpu知识点](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：gpu知识点)
 * [嵌入式笔记：freertos RTOS](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：freertos-RTOS)
 * [嵌入式笔记：linux驱动](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：linux驱动)
+* [嵌入式笔记：c基础](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：c基础)
