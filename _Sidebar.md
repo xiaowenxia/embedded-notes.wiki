@@ -1,27 +1,11 @@
-## Getting Started
-
+## 嵌入式笔记-目录
 * [嵌入式笔记：cortex内核](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：cortex内核)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
-
-## Migration Guide
-
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
-
-作者：EyreFree
-链接：https://juejin.im/post/5a3216c8f265da43333e6b54
-来源：掘金
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+* [嵌入式笔记：shell脚本](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：shell脚本)
+* [嵌入式笔记：git操作](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：git操作)
+* [嵌入式笔记：Makefile学习](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：Makefile学习)
+* [嵌入式笔记：uboot学习](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：uboot学习)
+* [嵌入式笔记：linux软件开发](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：linux软件开发)
+* [嵌入式笔记：tcpip协议栈](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：tcpip协议栈)
+* [嵌入式笔记：gpu知识点](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：gpu知识点)
+* [嵌入式笔记：freertos RTOS](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：freertos RTOS)
+* [嵌入式笔记：linux驱动](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：linux驱动)
