@@ -1,8 +1,8 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [嵌入式笔记：cortex内核](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：cortex内核)
+* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
 ## Migration Guide
