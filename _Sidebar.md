@@ -1,4 +1,5 @@
 ## 嵌入式笔记-目录
+* [目录](https://github.com/xiaowenxia/embedded-notes/wiki)
 * [嵌入式笔记：c基础](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：c基础)
 * [嵌入式笔记：tcpip协议栈](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：tcpip协议栈)
 * [嵌入式笔记：shell脚本](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：shell脚本)
