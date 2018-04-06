@@ -14,7 +14,7 @@
 ---
 #目录
 * [c语言基础](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：c基础)
-    * [c基础](./c基础.md#c基础)
+    * [c基础](https://github.com/xiaowenxia/embedded-notes/wiki/嵌入式笔记：c基础#c基础)
         * [数据类型说明](./c基础.md#数据类型说明)
         * [volatile](./c基础.md#volatile)
         * [指针](./c基础.md#函数指针)
