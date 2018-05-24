@@ -56,12 +56,25 @@ clean:
     <tr>
 </table>
 
+## make 调试参数
+```sh
+-p   #可以打印出make过程中的数据库， 下面研究一下内置的变量和规则。 
+-n   #只运行，不执行， 
+-d   #相当于--debug=a,  b(basic),v(verbose),i(implicity),j(innvocation of command),m(remake files) 
+```
+
+### 打印 内置变量和内置规则
+```sh
+make -p -f /dev/null 
+```
+> 详细的执行结果见[make内置变量和规则](https://github.com/xiaowenxia/embedded-notes/wiki/make%E5%86%85%E7%BD%AE%E5%8F%98%E9%87%8F%E5%92%8C%E8%A7%84%E5%88%99)
 ## include
     makefile包含
 
 ## -include
     makefile包含，当include过程中出现错误，不报错继续执行
-
+## sinclude
+    为了和其它的make程序进行兼容。也可以使用“sinclude”来代替“-include”（GNU所支持的方式）。
 ## MAKEFILES
     make会自动include这个环境变量中的值
 
@@ -236,6 +249,7 @@ $(origin variable)
 ```makefile
 contents := $(shell cat foo)
 files := $(shell echo *.c)
+sys := $(shell uname)
 ```
 ### make LOG以及控制函数
 ```makefile
@@ -243,3 +257,16 @@ $(info text)    #打印log
 $(warning text) #和 error 一样，但是 产生致命错误退出
 $(error text)   #产生致命错误，并提示“text”信息给用户，并退出 make 的执行
 ```
+
+## define endef
+```makefile
+define CompLib_Map
+$(eval \
+    COMP_LIB_COMPONENTS += \
+        $(if \
+            $(filter y,$(FEATURE_$(strip $(1)))),$(strip $(2)) \
+        ) \
+)
+endef
+```
+定义一个类似于函数（宏）的代码块：CompLib_Map
